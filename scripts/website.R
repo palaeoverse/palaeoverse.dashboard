@@ -120,7 +120,11 @@ website_pages <- function() {
     return(NULL)
   }
   pages |>
-    filter(grepl("^/[^/]*palaeoverse\\.org(/|$)", path)) |>
+    filter(
+      grepl("^/[^/]*palaeoverse\\.org(/|$)", path),
+      # Previews of modules under development, not visits from learners
+      !grepl("/modules-dev(/|$)", path)
+    ) |>
     mutate(
       # "/events" and "/events/" are the same page, and the root is the bare host
       url = sub("/$", "", sub("^/", "https://", path))
