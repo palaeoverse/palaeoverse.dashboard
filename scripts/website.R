@@ -123,7 +123,8 @@ website_pages <- function() {
     filter(
       grepl("^/[^/]*palaeoverse\\.org(/|$)", path),
       # Previews of modules under development, not visits from learners
-      !grepl("/modules-dev(/|$)", path)
+      !grepl("/modules-dev(/|$)", path),
+      !grepl("/pr-preview/", path)
     ) |>
     mutate(
       # "/events" and "/events/" are the same page, and the root is the bare host
