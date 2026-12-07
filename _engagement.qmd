@@ -32,7 +32,7 @@ bsky_average <- function(metric) {
 }
 
 # Visits to palaeoverse.org and its subdomains over the past month, as reported
-# by GoatCounter. "Visitors" rather than pageviews: GoatCounter counts a person
+# by GoatCounter. "Visits" rather than pageviews: GoatCounter counts a person
 # once per page per day.
 site_pages <- website_pages()
 ```
@@ -279,6 +279,55 @@ get_statistics("zulip_members") |>
   )
 ```
 
+#### Training
+
+##### Row
+
+```{r}
+#| title: Most visited modules (last 30 days)
+# Only the landing page of each module (and the index of all modules): summing
+# the visits of a module's pages would count people once per page they read.
+site_pages |>
+  filter(grepl("^/palaeoverse\\.org/training/modules(/[^/]*)?$", path)) |>
+  mutate(
+    link = paste0(
+      "<a href=\"",
+      url,
+      "\" target=\"_blank\">",
+      htmltools::htmlEscape(sub("^https://", "", url)),
+      "</a>"
+    )
+  ) |>
+  select(link, title, visits) |>
+  reactable(
+    columns = list(
+      link = colDef(name = "Module", html = TRUE),
+      title = colDef(name = "Title", minWidth = 200),
+      visits = colDef(name = "Visits")
+    ),
+    defaultSorted = list(visits = "desc"),
+    searchable = TRUE,
+    highlight = TRUE
+  )
+```
+
+```{r}
+#| title: Number of attendees
+workshops() |>
+  reactable(
+    columns = list(
+      event = colDef(name = "Event"),
+      title = colDef(name = "Title", minWidth = 200),
+      location = colDef(name = "Location"),
+      date = colDef(name = "Date"),
+      duration = colDef(name = "Duration"),
+      attendees = colDef(name = "Attendees")
+    ),
+    searchable = TRUE, 
+    highlight = TRUE
+  )
+```
+
 #### Website
 
 ##### Row
@@ -298,14 +347,14 @@ site_pages |>
       "</a>"
     )
   ) |>
-  select(url, title, visitors) |>
+  select(url, title, visits) |>
   reactable(
     columns = list(
       url = colDef(name = "Page", html = TRUE),
       title = colDef(name = "Title"),
-      visitors = colDef(name = "Visitors")
+      visits = colDef(name = "Visits")
     ),
-    defaultSorted = list(visitors = "desc"),
+    defaultSorted = list(visits = "desc"),
     searchable = TRUE,
     highlight = TRUE
   )
@@ -327,11 +376,11 @@ website_count_per_day() |>
 ###### Column
 
 ```{r}
-#| title: Visitors by country (last 30 days)
+#| title: Visits by country (last 30 days)
   countries_map <- website_countries_map()
   scale <- interpolate_palette(
     data = countries_map,
-    column = "visitors",
+    column = "visits",
     method = "quantile",
     n = 4,
     palette = colorRampPalette(c("#E0F2FA", "#64BDD8", "#0D725A"))
@@ -351,7 +400,7 @@ website_count_per_day() |>
       hover_options = list(fill_opacity = 1)
     ) |>
     add_legend(
-      "Visitors",
+      "Visits",
       values = get_legend_labels(scale, digits = 0),
       colors = get_legend_colors(scale),
       type = "continuous",

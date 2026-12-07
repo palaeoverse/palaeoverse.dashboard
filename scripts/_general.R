@@ -26,6 +26,7 @@ sources <- c(
   "coverage",
   "citations",
   "youtube",
+  "workshops",
   "bsky",
   "zulip",
   "website"

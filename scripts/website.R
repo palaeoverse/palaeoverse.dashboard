@@ -120,6 +120,7 @@ website_pages <- function() {
     return(NULL)
   }
   pages |>
+    rename(visits = visitors) |>
     filter(
       grepl("^/[^/]*palaeoverse\\.org(/|$)", path),
       # Previews of modules under development, not visits from learners
@@ -127,14 +128,27 @@ website_pages <- function() {
       !grepl("/pr-preview/", path)
     ) |>
     mutate(
-      # "/events" and "/events/" are the same page, and the root is the bare host
-      url = sub("/$", "", sub("^/", "https://", path))
+      # "/events", "/events/" and "/events/index.html" are the same page
+      path = sub("/(index\\.html)?$", "", path)
     ) |>
-    arrange(desc(visitors))
+    # GoatCounter counts visits per path, so a person reaching the same page
+    # by two paths is counted twice
+    summarise(
+      title = first(title),
+      visits = sum(visits),
+      .by = path
+    ) |>
+    mutate(
+      # The root is the bare host
+      url = sub("^/", "https://", path)
+    ) |>
+    arrange(desc(visits))
 }
 
 website_countries_map <- function() {
-  countries <- .website_stats()$countries
+  countries <- .website_stats()$countries |>
+    rename(visits = visitors)
+
   if (!NROW(countries)) {
     return(NULL)
   }
@@ -155,8 +169,8 @@ website_countries_map <- function() {
         "<strong>",
         country,
         "</strong><br>",
-        visitors,
-        " visitors"
+        visits,
+        " visits"
       )
     )
 }

@@ -32,6 +32,7 @@ Each source file has two sides:
 | `coverage.R`     | Codecov: code coverage                                  |
 | `citations.R`    | OpenAlex: citations of the paper describing each package |
 | `youtube.R`      | Youtube: lecture series views                           |
+| `workshops.R`    | Google Sheet: workshops and their attendees             |
 | `bsky.R`         | Bluesky: account stats and posts                        |
 | `zulip.R`        | Zulip: members and posts per channel                    |
 | `website.R`      | GoatCounter: visits of palaeoverse.org and package sites |
