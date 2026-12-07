@@ -47,6 +47,8 @@ so that the `refresh-data` workflow can access them.
 | `CODECOV_TOKEN`     | `coverage.R`             | Yes, for code coverage                                                 |
 | `GOATCOUNTER_TOKEN` | `website.R`              | Yes, for website visits (token with "read statistics" permission)      |
 | `YOUTUBE_KEY`       | `youtube.R`              | Yes, for Youtube views and subscribers                                 |
+| `ZULIP_EMAIL`       | `zulip.R`                | Yes, for Zulip members (email of the account owning the API key)       |
+| `ZULIP_API_KEY`     | `zulip.R`                | Yes, for Zulip members                                                 |
 
 The other sources (CRAN, OpenAlex, Bluesky, git clones) use public APIs and
 need no key. If a key is missing or invalid, the corresponding source is skipped

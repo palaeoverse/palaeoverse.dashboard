@@ -225,6 +225,60 @@ bsky_all_posts |>
     )
 ```
 
+#### Zulip
+
+##### Row
+
+```{r}
+#| output: asis
+vbox(
+  "Members",
+  "people",
+  get_latest("zulip_members")
+)
+```
+
+```{r}
+#| output: asis
+channel_posts <- zulip_posts()
+vbox(
+  "Posts in web-public channels",
+  "chat-dots",
+  sum(channel_posts$posts_total)
+)
+```
+
+##### Row
+
+```{r}
+#| title: Posts per web-public channel (last 30 days)
+channel_posts |>
+  select(channel, posts) |>
+  reactable(
+    columns = list(
+      channel = colDef(name = "Channel"),
+      posts = colDef(name = "Posts")
+    ),
+    defaultSorted = list(posts = "desc"),
+    highlight = TRUE
+  )
+```
+
+```{r}
+get_statistics("zulip_members") |>
+  rename(Members = value) |>
+  e_charts(x = date) |>
+  e_line(serie = Members) |>
+  e_legend(show = FALSE) |>
+  e_tooltip(trigger = "axis") |>
+  e_datazoom(type = "slider") |>
+  e_toolbox(show = FALSE) |>
+  e_title(
+    "Members over time",
+    subtext = "Current members, cumulative by join date"
+  )
+```
+
 #### Website
 
 ##### Row

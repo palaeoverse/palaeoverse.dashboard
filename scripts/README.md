@@ -33,13 +33,14 @@ Each source file has two sides:
 | `citations.R`    | OpenAlex: citations of the paper describing each package |
 | `youtube.R`      | Youtube: lecture series views                           |
 | `bsky.R`         | Bluesky: account stats and posts                        |
+| `zulip.R`        | Zulip: members and posts per channel                    |
 | `website.R`      | GoatCounter: visits of palaeoverse.org and package sites |
 
 Two files are different:
 
 - `metrics.R`: `update_metrics()` runs last and stacks every time series from
   the `.rds` files into `data/metrics.csv` (columns `pkg`, `date`, `metric`,
-  `value`). Organisation-level series (website, Youtube, Bluesky) have an empty
+  `value`). Organisation-level series (website, Youtube, Bluesky, Zulip) have an empty
   `pkg`.
 - `badges.R`: builds the HTML badges (R CMD check, pkgdown, Codecov). It
   doesn't collect anything.

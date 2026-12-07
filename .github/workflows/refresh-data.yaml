@@ -21,6 +21,8 @@ jobs:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
       GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+      ZULIP_EMAIL: ${{ secrets.ZULIP_EMAIL }}
+      ZULIP_API_KEY: ${{ secrets.ZULIP_API_KEY }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 

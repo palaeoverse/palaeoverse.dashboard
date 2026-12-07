@@ -7,7 +7,7 @@
 
 # One column of a stored data frame as a metric of the long table. Series that
 # belong to the organisation as a whole rather than to one package (the website,
-# Youtube, Bluesky) carry an empty package name.
+# Youtube, Bluesky, Zulip) carry an empty package name.
 .metric_rows <- function(data, column, metric, date_column = "date") {
   if (!NROW(data)) {
     return(NULL)
@@ -43,6 +43,7 @@ update_metrics <- function() {
     ),
     .metric_rows(bsky, "followers", "bsky_followers"),
     .metric_rows(bsky, "posts", "bsky_posts"),
+    .metric_rows(zulip_members(), "value", "zulip_members"),
     .metric_rows(
       website_count_per_day(),
       "count",
