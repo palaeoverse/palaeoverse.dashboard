@@ -423,7 +423,8 @@
 "",2026-12-13,"website_visits",35
 "",2026-12-14,"website_visits",54
 "",2026-12-15,"website_visits",47
-"",2026-12-16,"website_visits",1
+"",2026-12-16,"website_visits",57
+"",2026-12-17,"website_visits",1
 "",2026-09-01,"youtube_subscribers",214
 "",2026-09-02,"youtube_subscribers",214
 "",2026-09-03,"youtube_subscribers",214
@@ -3613,6 +3614,7 @@
 "palaeoverse",2026-12-14,"open_pull_requests",15
 "palaeoverse",2026-12-15,"open_pull_requests",16
 "palaeoverse",2026-12-16,"open_pull_requests",19
+"palaeoverse",2026-12-17,"open_pull_requests",21
 "palaeoverse",2022-06-21,"pull_requests",3
 "palaeoverse",2022-06-27,"pull_requests",4
 "palaeoverse",2022-07-04,"pull_requests",5
@@ -3753,6 +3755,7 @@
 "palaeoverse",2026-12-09,"pull_requests",243
 "palaeoverse",2026-12-15,"pull_requests",245
 "palaeoverse",2026-12-16,"pull_requests",248
+"palaeoverse",2026-12-17,"pull_requests",250
 "palaeoverse",2022-11-01,"reverse_dependencies",0
 "palaeoverse",2022-12-01,"reverse_dependencies",0
 "palaeoverse",2023-01-01,"reverse_dependencies",0
