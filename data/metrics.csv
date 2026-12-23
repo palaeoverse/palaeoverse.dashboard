@@ -441,7 +441,8 @@
 "",2026-12-19,"website_visits",71
 "",2026-12-20,"website_visits",55
 "",2026-12-21,"website_visits",81
-"",2026-12-22,"website_visits",1
+"",2026-12-22,"website_visits",67
+"",2026-12-23,"website_visits",0
 "",2026-09-01,"youtube_subscribers",214
 "",2026-09-02,"youtube_subscribers",214
 "",2026-09-03,"youtube_subscribers",214
@@ -938,6 +939,7 @@
 "palaeoverse",2026-12-17,"code_coverage",98.70175
 "palaeoverse",2026-12-18,"code_coverage",98.72105
 "palaeoverse",2026-12-21,"code_coverage",98.7317
+"palaeoverse",2026-12-22,"code_coverage",98.73978
 "palaeoverse",2022-03-11,"commits",4
 "palaeoverse",2022-05-02,"commits",8
 "palaeoverse",2022-05-03,"commits",16
@@ -1150,6 +1152,7 @@
 "palaeoverse",2026-12-18,"commits",686
 "palaeoverse",2026-12-21,"commits",688
 "palaeoverse",2026-12-22,"commits",690
+"palaeoverse",2026-12-23,"commits",692
 "palaeoverse",2022-03-11,"contributors",1
 "palaeoverse",2022-05-03,"contributors",2
 "palaeoverse",2022-06-21,"contributors",4
@@ -3014,6 +3017,7 @@
 "palaeoverse",2026-12-18,"lines_of_code",10325
 "palaeoverse",2026-12-21,"lines_of_code",10503
 "palaeoverse",2026-12-22,"lines_of_code",10454
+"palaeoverse",2026-12-23,"lines_of_code",10717
 "palaeoverse",2022-03-11,"mean_cyclomatic_complexity",4
 "palaeoverse",2022-05-02,"mean_cyclomatic_complexity",11.6666666666667
 "palaeoverse",2022-05-03,"mean_cyclomatic_complexity",10.5
@@ -3198,6 +3202,7 @@
 "palaeoverse",2026-12-18,"mean_cyclomatic_complexity",13.3709677419355
 "palaeoverse",2026-12-21,"mean_cyclomatic_complexity",12.9692307692308
 "palaeoverse",2026-12-22,"mean_cyclomatic_complexity",12.7272727272727
+"palaeoverse",2026-12-23,"mean_cyclomatic_complexity",11.1184210526316
 "palaeoverse",2022-06-21,"merged_pull_requests",3
 "palaeoverse",2022-07-15,"merged_pull_requests",5
 "palaeoverse",2022-07-18,"merged_pull_requests",6
@@ -3313,6 +3318,7 @@
 "palaeoverse",2026-12-18,"merged_pull_requests",216
 "palaeoverse",2026-12-21,"merged_pull_requests",218
 "palaeoverse",2026-12-22,"merged_pull_requests",220
+"palaeoverse",2026-12-23,"merged_pull_requests",222
 "palaeoverse",2022-06-17,"open_issues",2
 "palaeoverse",2022-06-21,"open_issues",3
 "palaeoverse",2022-06-22,"open_issues",3
@@ -3674,6 +3680,7 @@
 "palaeoverse",2026-12-18,"open_pull_requests",19
 "palaeoverse",2026-12-21,"open_pull_requests",20
 "palaeoverse",2026-12-22,"open_pull_requests",17
+"palaeoverse",2026-12-23,"open_pull_requests",15
 "palaeoverse",2022-06-21,"pull_requests",3
 "palaeoverse",2022-06-27,"pull_requests",4
 "palaeoverse",2022-07-04,"pull_requests",5
