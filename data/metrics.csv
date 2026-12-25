@@ -140,6 +140,7 @@
 "",2026-12-22,"bsky_followers",586
 "",2026-12-23,"bsky_followers",587
 "",2026-12-24,"bsky_followers",587
+"",2026-12-25,"bsky_followers",587
 "",2026-07-30,"bsky_posts",80
 "",2026-07-31,"bsky_posts",80
 "",2026-08-01,"bsky_posts",80
@@ -281,6 +282,7 @@
 "",2026-12-22,"bsky_posts",101
 "",2026-12-23,"bsky_posts",101
 "",2026-12-24,"bsky_posts",101
+"",2026-12-25,"bsky_posts",101
 "",2026-07-13,"website_visits",32
 "",2026-07-14,"website_visits",22
 "",2026-07-15,"website_visits",11
@@ -445,7 +447,8 @@
 "",2026-12-21,"website_visits",81
 "",2026-12-22,"website_visits",67
 "",2026-12-23,"website_visits",35
-"",2026-12-24,"website_visits",0
+"",2026-12-24,"website_visits",43
+"",2026-12-25,"website_visits",3
 "",2026-09-01,"youtube_subscribers",214
 "",2026-09-02,"youtube_subscribers",214
 "",2026-09-03,"youtube_subscribers",214
@@ -561,6 +564,7 @@
 "",2026-12-22,"youtube_subscribers",243
 "",2026-12-23,"youtube_subscribers",243
 "",2026-12-24,"youtube_subscribers",243
+"",2026-12-25,"youtube_subscribers",243
 "",2026-02-06,"zulip_members",3
 "",2026-02-09,"zulip_members",4
 "",2026-03-02,"zulip_members",5
@@ -2685,8 +2689,9 @@
 "palaeoverse",2026-12-20,"cran_downloads",23328
 "palaeoverse",2026-12-21,"cran_downloads",23364
 "palaeoverse",2026-12-22,"cran_downloads",23387
-"palaeoverse",2026-12-23,"cran_downloads",23387
-"palaeoverse",2026-12-24,"cran_downloads",23387
+"palaeoverse",2026-12-23,"cran_downloads",23409
+"palaeoverse",2026-12-24,"cran_downloads",23409
+"palaeoverse",2026-12-25,"cran_downloads",23409
 "palaeoverse",2022-10-31,"cran_releases",1
 "palaeoverse",2023-01-12,"cran_releases",2
 "palaeoverse",2023-02-16,"cran_releases",3
@@ -4874,8 +4879,9 @@
 "rmacrostrat",2026-12-20,"cran_downloads",9225
 "rmacrostrat",2026-12-21,"cran_downloads",9245
 "rmacrostrat",2026-12-22,"cran_downloads",9263
-"rmacrostrat",2026-12-23,"cran_downloads",9263
-"rmacrostrat",2026-12-24,"cran_downloads",9263
+"rmacrostrat",2026-12-23,"cran_downloads",9286
+"rmacrostrat",2026-12-24,"cran_downloads",9286
+"rmacrostrat",2026-12-25,"cran_downloads",9286
 "rmacrostrat",2024-07-31,"cran_releases",1
 "rmacrostrat",2024-09-17,"cran_releases",2
 "rmacrostrat",2024-10-18,"cran_releases",3
@@ -8417,8 +8423,9 @@
 "rphylopic",2026-12-20,"cran_downloads",57861
 "rphylopic",2026-12-21,"cran_downloads",57928
 "rphylopic",2026-12-22,"cran_downloads",57955
-"rphylopic",2026-12-23,"cran_downloads",57955
-"rphylopic",2026-12-24,"cran_downloads",57955
+"rphylopic",2026-12-23,"cran_downloads",57991
+"rphylopic",2026-12-24,"cran_downloads",57991
+"rphylopic",2026-12-25,"cran_downloads",57991
 "rphylopic",2018-11-19,"cran_releases",1
 "rphylopic",2020-06-04,"cran_releases",2
 "rphylopic",2023-03-20,"cran_releases",3
@@ -10684,8 +10691,9 @@
 "sepkoski",2026-12-20,"cran_downloads",10423
 "sepkoski",2026-12-21,"cran_downloads",10456
 "sepkoski",2026-12-22,"cran_downloads",10468
-"sepkoski",2026-12-23,"cran_downloads",10468
-"sepkoski",2026-12-24,"cran_downloads",10468
+"sepkoski",2026-12-23,"cran_downloads",10507
+"sepkoski",2026-12-24,"cran_downloads",10507
+"sepkoski",2026-12-25,"cran_downloads",10507
 "sepkoski",2022-11-23,"cran_releases",1
 "sepkoski",2025-02-24,"forks",1
 "sepkoski",2024-08-20,"github_stars",1
