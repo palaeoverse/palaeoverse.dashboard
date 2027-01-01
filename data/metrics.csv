@@ -3730,6 +3730,7 @@
 "palaeoverse",2026-12-21,"open_pull_requests",20
 "palaeoverse",2026-12-22,"open_pull_requests",17
 "palaeoverse",2026-12-23,"open_pull_requests",18
+"palaeoverse",2027-01-01,"open_pull_requests",19
 "palaeoverse",2022-06-21,"pull_requests",3
 "palaeoverse",2022-06-27,"pull_requests",4
 "palaeoverse",2022-07-04,"pull_requests",5
@@ -3873,6 +3874,7 @@
 "palaeoverse",2026-12-17,"pull_requests",251
 "palaeoverse",2026-12-21,"pull_requests",254
 "palaeoverse",2026-12-23,"pull_requests",257
+"palaeoverse",2027-01-01,"pull_requests",258
 "palaeoverse",2022-11-01,"reverse_dependencies",0
 "palaeoverse",2022-12-01,"reverse_dependencies",0
 "palaeoverse",2023-01-01,"reverse_dependencies",0
@@ -3923,6 +3925,7 @@
 "palaeoverse",2026-10-01,"reverse_dependencies",3
 "palaeoverse",2026-11-01,"reverse_dependencies",4
 "palaeoverse",2026-12-01,"reverse_dependencies",4
+"palaeoverse",2027-01-01,"reverse_dependencies",5
 "rmacrostrat",2024-07-31,"citations",1
 "rmacrostrat",2025-05-30,"citations",2
 "rmacrostrat",2025-08-05,"citations",3
@@ -5150,6 +5153,7 @@
 "rmacrostrat",2026-10-01,"reverse_dependencies",1
 "rmacrostrat",2026-11-01,"reverse_dependencies",1
 "rmacrostrat",2026-12-01,"reverse_dependencies",1
+"rmacrostrat",2027-01-01,"reverse_dependencies",1
 "rphylopic",2018-11-19,"citations",1
 "rphylopic",2023-10-20,"citations",2
 "rphylopic",2023-11-02,"citations",3
@@ -9235,6 +9239,7 @@
 "rphylopic",2026-10-01,"reverse_dependencies",2
 "rphylopic",2026-11-01,"reverse_dependencies",2
 "rphylopic",2026-12-01,"reverse_dependencies",2
+"rphylopic",2027-01-01,"reverse_dependencies",2
 "sepkoski",2024-09-29,"closed_issues",1
 "sepkoski",2022-11-10,"commits",1
 "sepkoski",2022-11-11,"commits",2
@@ -10852,3 +10857,4 @@
 "sepkoski",2026-10-01,"reverse_dependencies",0
 "sepkoski",2026-11-01,"reverse_dependencies",0
 "sepkoski",2026-12-01,"reverse_dependencies",0
+"sepkoski",2027-01-01,"reverse_dependencies",0
